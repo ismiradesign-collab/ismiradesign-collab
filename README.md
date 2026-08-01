@@ -1,16 +1,14 @@
-## Hi there 👋
+# İsmirasoft 👋
 
-<!--
-**ismiradesign-collab/ismiradesign-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+İzmir merkezli yazılım firması. Kurumsal web siteleri, e-ticaret yazılımları ve domain-lock lisanslı özel yazılım çözümleri geliştiriyoruz.
 
-Here are some ideas to get you started:
+## Ne Yapıyoruz?
+- 🌐 Kurumsal & E-Ticaret Web Siteleri
+- ⚙️ PHP / SQL ile Özel Yazılım Geliştirme
+- 🔐 Domain-Lock Lisanslama Sistemleri
+- 📈 Teknik SEO Danışmanlığı
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## İletişim
+- 🌍 [ismirasoft.com](https://ismirasoft.com)
+- 📧 info@ismirasoft.com
+- 📍 İzmir, Türkiye
